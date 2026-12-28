@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Recipe Dice: privacy policy</h1>
-<p>Last updated: 2026-12-25. Contact: <a href="mailto:recipedice.app@gmail.com">recipedice.app@gmail.com</a></p>
+<p>Last updated: 2026-12-28. Contact: <a href="mailto:recipedice.app@gmail.com">recipedice.app@gmail.com</a></p>
 <p><strong>Without an account</strong>, everything you make in the app (kitchen, plans, recipes, notes, photos, restaurant lists) stays on your phone. If Android backup is on, your phone also keeps a copy in your own Google account.</p>
 <p><strong>With an account</strong>, these are stored on our server (hosted by Supabase) so your devices and your household can share them:</p>
 <ul>
@@ -19,9 +19,18 @@
 <p>Only members of your household can read them. Photos are saved without location or camera data.</p>
 <p><strong>Shared recipes.</strong> A recipe becomes public only when you tap “Share to community”. Then anyone can see that recipe, its photos and links, and your name, until you stop sharing it.</p>
 <p><strong>Reports.</strong> If you report a shared recipe, we store your account and what you wrote, to look into it.</p>
+<p><strong>Location.</strong> The shopping list can use your approximate location to find the nearest stores. It asks first, looks only while the shopping list is open, compares your location with a store list inside the app, and then forgets it. Your location is never saved or sent to us or anyone else.</p>
+<p><strong>Photos of your kitchen.</strong> If you are signed in, you can photograph your sauces or fridge to fill in what you have. This is optional, and the app asks for your consent before the first photo. If you agree:</p>
+<ul>
+<li>The photo goes through our server to Google's Gemini API (the Gemini Decision model), which tells us how likely each ingredient is in it. We send the photo without its location and camera data, and without your name or email address.</li>
+<li>Neither the app nor our server keeps the photo. We count how many photos you send per day, to limit costs.</li>
+<li>We use the free tier of the Gemini API. Under <a href="https://ai.google.dev/gemini-api/terms">Google's terms</a>, Google may keep the photo and the answer, use them to improve its products and machine learning, and have people review them. Google says it separates them from the account they were sent with before anyone reviews them.</li>
+<li>Please do not photograph people, documents or anything private.</li>
+</ul>
+<p>You can withdraw consent at any time: Shopping → Check what I have at home → Stop using photos. No more photos are sent after that. We cannot call back photos that were already sent. Without consent, you can tick what you have by hand.</p>
 <p><strong>Google Maps lists.</strong> If you import a list, the app opens Google's page inside the app. You sign in to Google there, not to us; the app reads only the place names, addresses and links on that page.</p>
 <p><strong>Videos.</strong> YouTube videos play in YouTube's own player inside the app, so Google receives what it receives from any YouTube player (<a href="https://policies.google.com/privacy">Google's privacy policy</a>). Bilibili videos load directly from Bilibili's servers, which see your IP address.</p>
-<p>We have no ads and no analytics, and we do not sell or share your data. Opening a map, post or video link takes you to that site, which has its own policy.</p>
+<p>We have no ads and no analytics, and we do not sell your data. We share it only as described here: kitchen photos with Google, if you agree. Opening a map, post or video link takes you to that site, which has its own policy.</p>
 <h2>Delete your account</h2>
 <p>In the app: Kitchen → Account &amp; household → Delete account. This removes your account, your shared recipes and, if nobody else is in it, your household with its plans, lists and photos. If others are in the household, what you added there stays with them, without your name.</p>
 <p>Without the app: write to the address above from your account's email address, and we will delete it within 30 days.</p>
